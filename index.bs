@@ -361,7 +361,7 @@ To <dfn lt="obtain-dip">obtain a document isolation policy</dfn> given a
       [=dip-reporting-endpoint|reporting endpoint=] to
       *parsedItem*[1]["report-to"].
 5. Set *parsedItem* be the result of [=getting a structured field value=] with
-   `Document-Isolation-Policyi-Report-Only` and "item" from *response*'s
+   `Document-Isolation-Policy-Report-Only` and "item" from *response*'s
    [=header list=].
 6. If *parsedItem* is non-null:
    1. If *parsedItem*[0] is
